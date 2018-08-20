@@ -114,6 +114,7 @@ c-wiz,
     color: #434343;
 }
 ```
-上面的url可以替换为自己的背景图片，这种样式的安装方式的好处是方便，个性化强，可以根据自己的喜好修改，避免修改网站源码，相关教程可以参考：[教你屏蔽CSDN广告](https://blog.csdn.net/ds19991999/article/details/81843055)，简单的介绍了这个插件的使用方法，当然你也可以直接把上面的代码复制到你的custom.css文件末尾中，也能达到同样的效果。
+* 上面的url可以替换为自己的背景图片，这种样式的安装方式的好处是方便，个性化强，可以根据自己的喜好修改，避免修改网站源码，相关教程可以参考：[教你屏蔽CSDN广告](https://blog.csdn.net/ds19991999/article/details/81843055)，简单的介绍了这个插件的使用方法，当然你也可以直接把上面的代码复制到你的custom.css文件末尾中，也能达到同样的效果。
 ![效果图](https://raw.githubusercontent.com/ds19991999/githubimg/master/picgo/20180820123940.jpg)
+* 相关的背景图片可以看这里的素材：[background](https://raw.githubusercontent.com/ds19991999/ds19991999.github.io/master/assets/background/)
 
