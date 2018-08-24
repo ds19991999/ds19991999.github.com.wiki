@@ -1,4 +1,7 @@
 Welcome to the ds19991999.github.io wiki!
+
+* 归功于GitHub的分布式版本控制系统，虽然是同一个博客，但是之前的代码还在，点击下面对应链接，直接 `clone` 就可以得到对应版本的博客源码。
+
 ## 一、主题风格：
 ### Simple风格
 * [simple](https://github.com/ds19991999/ds19991999.github.io/tree/simple)之前用的极简主题，基本功能十分完善，评论，站内搜索，分类，云标签等等都有实现。
